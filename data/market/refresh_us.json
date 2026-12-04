@@ -1,15 +1,16 @@
 {
   "region": "us",
-  "refreshed_utc": "2026-12-02T21:50:13.225532+00:00",
+  "refreshed_utc": "2026-12-04T01:19:06.299717+00:00",
   "markets": {
     "USA": {
-      "status": "PARTIAL",
+      "status": "OK",
       "changed": [
         "XLC",
         "XLY",
         "XLP",
         "XLE",
         "XLF",
+        "XLV",
         "XLI",
         "XLB",
         "XLRE",
@@ -18,9 +19,7 @@
         "SPY"
       ],
       "unchanged": [],
-      "unavailable_this_run": [
-        "XLV"
-      ],
+      "unavailable_this_run": [],
       "request_start": "2026-11-21",
       "latest_dates": {
         "XLC": "2026-12-02",
@@ -28,7 +27,7 @@
         "XLP": "2026-12-02",
         "XLE": "2026-12-02",
         "XLF": "2026-12-02",
-        "XLV": "2026-12-01",
+        "XLV": "2026-12-02",
         "XLI": "2026-12-02",
         "XLB": "2026-12-02",
         "XLRE": "2026-12-02",
@@ -54,7 +53,7 @@
       ],
       "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-11-21",
+      "request_start": "2026-11-22",
       "latest_dates": {
         "IXN": "2026-12-02",
         "IXG": "2026-12-02",
@@ -96,7 +95,7 @@
       ],
       "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-11-21",
+      "request_start": "2026-11-22",
       "latest_dates": {
         "SPY": "2026-12-02",
         "INDA": "2026-12-02",
@@ -136,7 +135,7 @@
         "IWVL",
         "ISZE"
       ],
-      "request_start": "2021-11-28",
+      "request_start": "2021-11-30",
       "latest_dates": {
         "IWVL": null,
         "IWFG": "2026-12-02",
@@ -162,7 +161,7 @@
       ],
       "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-11-21",
+      "request_start": "2026-11-22",
       "latest_dates": {
         "IVE": "2026-12-02",
         "IVW": "2026-12-02",
@@ -190,7 +189,7 @@
       ],
       "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-11-21",
+      "request_start": "2026-11-22",
       "latest_dates": {
         "VT": "2026-12-02",
         "BNDX": "2026-12-02",
@@ -220,7 +219,7 @@
       ],
       "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-11-21",
+      "request_start": "2026-11-22",
       "latest_dates": {
         "VTI": "2026-12-02",
         "IEF": "2026-12-02",
@@ -236,7 +235,6 @@
     }
   },
   "errors": [
-    "USA: unavailable this run: XLV",
     "GlobalFactors: unavailable this run: IWVL, ISZE"
   ]
 }
