@@ -1,10 +1,13 @@
 {
   "region": "us",
-  "refreshed_utc": "2027-01-01T07:25:26.886542+00:00",
+  "refreshed_utc": "2027-01-02T06:54:17.004407+00:00",
   "markets": {
     "USA": {
-      "status": "PARTIAL",
+      "status": "OK",
       "changed": [
+        "XLI"
+      ],
+      "unchanged": [
         "XLC",
         "XLY",
         "XLP",
@@ -17,11 +20,8 @@
         "XLU",
         "SPY"
       ],
-      "unchanged": [],
-      "unavailable_this_run": [
-        "XLI"
-      ],
-      "request_start": "2026-12-19",
+      "unavailable_this_run": [],
+      "request_start": "2026-12-20",
       "latest_dates": {
         "XLC": "2026-12-31",
         "XLY": "2026-12-31",
@@ -29,7 +29,7 @@
         "XLE": "2026-12-31",
         "XLF": "2026-12-31",
         "XLV": "2026-12-31",
-        "XLI": "2026-12-30",
+        "XLI": "2026-12-31",
         "XLB": "2026-12-31",
         "XLRE": "2026-12-31",
         "XLK": "2026-12-31",
@@ -39,7 +39,8 @@
     },
     "Global": {
       "status": "OK",
-      "changed": [
+      "changed": [],
+      "unchanged": [
         "IXN",
         "IXG",
         "IXJ",
@@ -52,9 +53,8 @@
         "IXP",
         "ACWI"
       ],
-      "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-12-20",
+      "request_start": "2026-12-21",
       "latest_dates": {
         "IXN": "2026-12-31",
         "IXG": "2026-12-31",
@@ -71,7 +71,8 @@
     },
     "Countries": {
       "status": "OK",
-      "changed": [
+      "changed": [],
+      "unchanged": [
         "SPY",
         "INDA",
         "EWJ",
@@ -94,9 +95,8 @@
         "UAE",
         "ACWI"
       ],
-      "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-12-20",
+      "request_start": "2026-12-21",
       "latest_dates": {
         "SPY": "2026-12-31",
         "INDA": "2026-12-31",
@@ -136,7 +136,7 @@
         "IWVL",
         "ISZE"
       ],
-      "request_start": "2021-12-28",
+      "request_start": "2021-12-29",
       "latest_dates": {
         "IWVL": null,
         "IWFG": "2026-12-31",
@@ -150,7 +150,8 @@
     },
     "USAFactors": {
       "status": "OK",
-      "changed": [
+      "changed": [],
+      "unchanged": [
         "IVE",
         "IVW",
         "MTUM",
@@ -160,9 +161,8 @@
         "VYM",
         "SPY"
       ],
-      "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-12-20",
+      "request_start": "2026-12-21",
       "latest_dates": {
         "IVE": "2026-12-31",
         "IVW": "2026-12-31",
@@ -176,7 +176,8 @@
     },
     "GlobalAssets": {
       "status": "OK",
-      "changed": [
+      "changed": [],
+      "unchanged": [
         "VT",
         "BNDX",
         "IEF",
@@ -188,9 +189,8 @@
         "BIL",
         "ACWI"
       ],
-      "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-12-20",
+      "request_start": "2026-12-21",
       "latest_dates": {
         "VT": "2026-12-31",
         "BNDX": "2026-12-31",
@@ -206,7 +206,8 @@
     },
     "USAAssets": {
       "status": "OK",
-      "changed": [
+      "changed": [],
+      "unchanged": [
         "VTI",
         "IEF",
         "TLT",
@@ -218,9 +219,8 @@
         "SGOV",
         "SPY"
       ],
-      "unchanged": [],
       "unavailable_this_run": [],
-      "request_start": "2026-12-20",
+      "request_start": "2026-12-21",
       "latest_dates": {
         "VTI": "2026-12-31",
         "IEF": "2026-12-31",
@@ -236,7 +236,6 @@
     }
   },
   "errors": [
-    "USA: unavailable this run: XLI",
     "GlobalFactors: unavailable this run: IWVL, ISZE"
   ]
 }
